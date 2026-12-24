@@ -10,6 +10,14 @@
 
 A mission-led A4 CV for non-profit and international development programme officers. An Impact summary with three headline reach figures opens the page, followed by a grants table (donor, amount, outcome), experience with field postings, education, certifications and languages. Serif headings over a clean sans body in dark olive-brown with a soft clay accent, single column, no photo.
 
+## Who this is for
+
+A mission-led A4 CV for non-profit and international development programme officers.
+
+## Keywords
+
+Ripple resume template, Ripple resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
